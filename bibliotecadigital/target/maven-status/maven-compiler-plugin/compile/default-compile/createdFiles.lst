@@ -1,0 +1,11 @@
+com\biblioteca\model\Libro.class
+com\biblioteca\dao\LibroDAO.class
+com\biblioteca\dao\PrestamoDAO.class
+com\biblioteca\model\Usuario.class
+com\biblioteca\controller\LibroServlet.class
+com\biblioteca\controller\LogoutServlet.class
+com\biblioteca\model\Prestamo.class
+com\biblioteca\controller\PrestamoServlet.class
+com\biblioteca\dao\Conexion.class
+com\biblioteca\controller\LoginServlet.class
+com\biblioteca\dao\UsuarioDAO.class
